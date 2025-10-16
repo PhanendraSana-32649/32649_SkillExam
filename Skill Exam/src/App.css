@@ -1,0 +1,107 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.weather-app {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  color: white;
+}
+
+.weather-app h1 {
+  margin-bottom: 30px;
+  font-size: 2.5em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.weather-app form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.weather-app input {
+  flex: 1;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  outline: none;
+}
+
+.weather-app button {
+  padding: 12px 30px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.weather-app button:hover {
+  background-color: #45a049;
+}
+
+.weather-app button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.error {
+  background-color: rgba(255, 0, 0, 0.2);
+  color: #ffcccc;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px 0;
+  border: 1px solid rgba(255, 0, 0, 0.5);
+}
+
+.weather-details {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.weather-details h2 {
+  margin-bottom: 20px;
+  font-size: 1.8em;
+}
+
+.weather-info {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.weather-info p {
+  font-size: 1.2em;
+  margin: 10px 0;
+}
+
+.temperature {
+  font-size: 3em !important;
+  font-weight: bold;
+  margin: 20px 0 !important;
+}
+
+.condition {
+  font-size: 1.5em !important;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.humidity {
+  font-size: 1.1em !important;
+  opacity: 0.9;
+}
